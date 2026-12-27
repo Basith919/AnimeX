@@ -19,7 +19,7 @@ import java.util.Calendar
 import java.util.concurrent.atomic.AtomicBoolean
 
 class KuramanimeProvider : MainAPI() {
-    override var mainUrl = "https://v20.kuramanime.ing"
+    override var mainUrl = "https://v10.kuramanime.blog/"
     override var name = "Kuramanime"
     override val hasQuickSearch = true
     override val hasMainPage = true
